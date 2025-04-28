@@ -32,6 +32,8 @@ The device used is a NXP Semicon, PCA9671 GPIO Expander.
 
 The [PGEZ PCA9671 GPIO Expander Zero](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero) board, can stack up to a theoretical 64 x 16 GPIOs (1024 Inputs or outputs).
 
+_NB. You will need to ensure that you have a sufficient DC power source for this._
+
 ![PGEZ PCA9671 GPIO Expander Zero on ESPuno Pi Zero](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20with%20PGEZ%20PCA9671%20Port%20Expander.jpg)
 
 ### **Datasheets**
