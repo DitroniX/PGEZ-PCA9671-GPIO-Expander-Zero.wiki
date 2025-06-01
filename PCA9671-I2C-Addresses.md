@@ -4,8 +4,7 @@ If only using a single board, then you can use the default address.
 
 The addressing has three banks A, B and C. Each bank has four switches, so 16 settings on each switch.
 
-Default is 0x20 when all switches are OFF
-
+Default is 0x20 when all switches are OFF.  [See DIP Switches](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/PCA9671-GPIO-Expander#dip-switches)
 ### Stackable Boards
 
 Enables **PGEZ **board must have a unique I2C address.
