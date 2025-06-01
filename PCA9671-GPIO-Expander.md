@@ -28,6 +28,20 @@ The device used is a NXP Semicon, PCA9671 GPIO Expander.
 	* MCP23017 (https://github.com/RobTillaart/MCP23017_RT)
 		* Works but is restricted to addresses 0x20 to 0x27
 
+### **DIP Switches**
+
+The PGEZ has THREE DIP Switch Banks, each with FOUR selectable Switches.
+
+* Default is 0x20 when all switches are OFF
+* If only using a single board, then you can use the default address.
+* The addressing has three banks A, B and C. Each bank has four switches, so 16 settings on each switch.
+
+To change a switch setting, simply slide the switch using a pen or pencil.  Switch Settings can be found [here.](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/PCA9671-I2C-Addresses)
+
+_NB. The 'Yellow' protective film, which maybe still on the DIP switches from production, maybe removed using sellotape and lifting up, or simply left in place._
+
+![](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/PGEZ%20PCA9671%20GPIO%20Expander%20DIP%20Switches.jpg)
+
 ### **Stacking**
 
 The [PGEZ PCA9671 GPIO Expander Zero](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero) board, can stack up to a theoretical 64 x 16 GPIOs (1024 Inputs or outputs).
@@ -35,6 +49,9 @@ The [PGEZ PCA9671 GPIO Expander Zero](https://github.com/DitroniX/PGEZ-PCA9671-G
 _NB. You will need to ensure that you have a sufficient DC power source for this._
 
 ![PGEZ PCA9671 GPIO Expander Zero on ESPuno Pi Zero](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20with%20PGEZ%20PCA9671%20Port%20Expander.jpg)
+
+PGEZ on ESPuno Pi Zero Stacked with Straight and Angled GPIO Pin Headers
+![PGEZ on ESPuno Pi Zero Stacked with Straight and Angled GPIO Pin Headers](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/PGEZ%20on%20ESPUno%20Pi%20Zero%20Stacked%20with%20Straight%20and%20Angled%20GPIO%20Pin%20Headers.jpg)
 
 ### **Datasheets**
 
