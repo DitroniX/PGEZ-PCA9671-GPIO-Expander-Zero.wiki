@@ -36,7 +36,7 @@ The PGEZ has THREE DIP Switch Banks, each with FOUR selectable Switches.
 * If only using a single board, then you can use the default address.
 * The addressing has three banks A, B and C. Each bank has four switches, so 16 settings on each switch.
 
-To change a switch setting, simply slide the switch using a pen or pencil.  Switch Settings can be found [here.](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/PCA9671-I2C-Addresses)
+To change a switch setting, simply slide the switch using a pen or pencil.  Switch Settings can be found [here.](https://ditronix.github.io/projects/pgez/PCA9671-I2C-Addresses.html)
 
 _NB. The 'Yellow' protective film, which maybe still on the DIP switches from production, maybe removed using sellotape and lifting up, or simply left in place._
 
