@@ -13,3 +13,7 @@ You could optionally obtain separately angled headers, so allowing for the GPIO 
 
 Examples available from online suppliers such as AliExpress etc.
 ![](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/Angled%20Triple%20Head%20Pins.jpg)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
