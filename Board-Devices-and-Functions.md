@@ -1,10 +1,22 @@
 # Board devices and functions
 
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/Board-Devices-and-Functions)
+
+<a href="https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — PGEZ — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.png" alt="PGEZ board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
 This is the canonical device reference for **PGEZ**. It explains what the main devices do and how firmware communicates with them. Code READMEs link here rather than maintaining another copy of the inventory.
 
 ## Hardware source and revision
 
-Latest local schematic reviewed: **PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Schematic.pdf** (1 sheet).
+Latest schematic CAD reviewed for the diagram: **PGEZ PCA9671 GPIO Expander Zero 1.2505.104.sch**. The existing PDF export is revision 1.2504.103; use the stated revision when comparing files.
 
 The Raspberry Pi or other I2C controller is the external host. The expander GPIOs, indicator LEDs, and address-selection switches do not constitute a separate programmable MCU.
 
