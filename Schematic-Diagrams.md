@@ -5,9 +5,9 @@
 
 [Board devices and interfaces diagram](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/wiki/Board-Devices-and-Functions)
 
-<a href="https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — PGEZ — A3 landscape</a>
+<a href="https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.pdf?v=255bdc396a1bf389" target="_blank" rel="noopener noreferrer">Printable PDF — PGEZ — A3 landscape</a>
 
-<a href="https://raw.githubusercontent.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.png" alt="PGEZ board devices and interfaces diagram" /></a>
+<a href="https://raw.githubusercontent.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.png?v=3b6463ec586f77a5" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/main/Datasheets%20and%20Information/Diagrams/pgez-Board-Devices-and-Interfaces-1.2505.104-r2.png?v=3b6463ec586f77a5" alt="PGEZ board devices and interfaces diagram" /></a>
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
