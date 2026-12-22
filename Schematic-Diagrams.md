@@ -1,5 +1,15 @@
 # Schematic diagrams
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 1.2504.103 | [Colour](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Schematic.pdf) | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- board-diagram:start -->
 ## Graphical board overview
 
@@ -11,8 +21,3 @@
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
-
-
-## Published schematic files
-
-- [PGEZ PCA9671 GPIO Expander Zero 1.2504.103 Schematic.pdf](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/PGEZ%20PCA9671%20GPIO%20Expander%20Zero%201.2504.103%20Schematic.pdf)
