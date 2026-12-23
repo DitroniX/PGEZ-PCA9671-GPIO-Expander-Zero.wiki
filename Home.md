@@ -2,6 +2,12 @@
 
 Welcome to the PGEZ-PCA9671-GPIO-Expander-Zero wiki!
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/PGEZ-PCA9671-GPIO-Expander-Zero/) · [Board devices](https://docs.ditronix.net/projects/pgez/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pgez/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/discussions)
+<!-- /ditronix-guide-links -->
+
 Prerelease Information (March 2025)
 
 ![PGEZ PCA9671 GPIO Expander Zero - PROTO](https://github.com/DitroniX/PGEZ-PCA9671-GPIO-Expander-Zero/blob/main/Datasheets%20and%20Information/PGEZ%20PCA9671%20GPIO%20Expander%20Zero%20PROTO.jpg)
